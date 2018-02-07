@@ -1,8 +1,8 @@
-##PB编码
+## PB编码
 
 记录pb的二进制通信格式。主要目的是理解pb是如何编码的。
 
-###最基本的数据类型
+### 最基本的数据类型
 对于以下最基本的数据类型进行编码
 
 ~~~
@@ -19,7 +19,7 @@ message Test1 {
 
 如何理解以上的编码数据，首先得了解***Varints***
 
-###Varints
+### Varints
 ***Varints***是一种数字编码方式，它使用一个或多个字节进行编码，越小的数字占用的字节数越少。
 
 ***Varints***中的每个字节最高位表示当前字节后面紧跟的字节是否为当前数字的一部分，剩下的7位表示数字的值。数字值的存储方式为`least significant group first`，也就是低位存储在前面
@@ -66,5 +66,5 @@ message Test1 {
 
 ---
 
-####参考文档
+#### 参考文档
 Protocol Buffers Document - Encoding [https://developers.google.com/protocol-buffers/docs/encoding](https://developers.google.com/protocol-buffers/docs/encoding)
