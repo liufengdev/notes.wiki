@@ -8,4 +8,4 @@
 
 ### 1.信息存储
 
-![图片](/images/WechatIMG119.jpeg)
+![图片](https://github.com/liufengdev/notes/blob/master/csapp/WechatIMG119.jpeg)
