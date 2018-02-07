@@ -7,5 +7,3 @@
 `浮点数`(floating-point)编码是表示实数的科学计数法的以2为基数的版本
 
 ### 1.信息存储
-
-![图片](https://github.com/liufengdev/notes/blob/master/csapp/WechatIMG119.jpeg)
